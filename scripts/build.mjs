@@ -10,7 +10,7 @@ const out = path.join(root, 'dist');
 await rm(out, { recursive: true, force: true });
 await mkdir(path.join(out, 'photography'), { recursive: true });
 for (const item of [
-  'index.html', 'photography/index.html', 'assets', 'stylesheets/site.css', 'locations',
+  'index.html', 'photography/index.html', 'assets', 'stylesheets/site.css',
   'unfold/topics/index.html', 'unfold/topics/UltraBERT/index.html',
   'unfold/topics/ModernBERT/index.html', 'unfold/topics/Cascade-Vs-Speech-To-Speech-In-Azure-Voice-Agents/index.html',
   'favicon.ico', 'google288d4618e190d101.html',
